@@ -1,0 +1,100 @@
+# Memecoin Top Holders
+
+Top 20 holders of any Solana memecoin with their share of supply, the top 10 / top 20 / dev share, and the curve and pool wallets flagged. CLI and Node library.
+
+<p>
+  <a href="https://memecoinapi.com"><b>Powered by memecoinapi.com</b></a>: one API for pump.fun and every memecoin launchpad.
+  &nbsp;<a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a>
+</p>
+
+![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+
+## Quick start
+
+```bash
+export MEMECOINAPI_KEY=c2a_your_key        # PowerShell: $env:MEMECOINAPI_KEY="c2a_your_key"
+npx github:blixtrade/memecoin-holders --help
+```
+
+Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call costs a fraction of a cent from your credit; see [pricing](https://memecoinapi.com/pricing).
+
+## Use it from the terminal
+
+```bash
+npx github:blixtrade/memecoin-holders 8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump
+```
+
+Add `--json` to any command for the raw answer.
+
+```text
+$ memecoin-holders 8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump
+$NELSON  8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump
+Holders: 216   top 10: 26.94%   top 20: 39.69%   dev: 0%
+
+#  WALLET                                        SHARE
+-  --------------------------------------------  ------  ----
+1  2tRUjxHZpDRy87gNeSjxzTvk84SDnQkVcXqGzY8RatCv  31.78%  pool
+2  DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC  3.33%
+3  argBY3beN7VRYuDCiwktZ9sDSG3UncrpzSwjQ83pwER   3.19%
+4  ELj5RdRsq31h8qvNhtaq1nWJkLFf1G5gL5XVTinj1DoS  3.07%
+```
+
+## Use it from Node
+
+```bash
+npm install github:blixtrade/memecoin-holders
+```
+
+```js
+import { topHolders } from 'memecoin-holders';
+
+const h = await topHolders('8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump');
+console.log('top 10 hold', h.top10_pct + '%', 'dev holds', h.dev_pct + '%');
+```
+
+Node 18 or newer, no dependencies. The key is read from `MEMECOINAPI_KEY`, or pass `{ key }` to any function.
+
+## What it calls
+
+| Endpoint | Docs |
+| --- | --- |
+| `GET /v1/memecoin/token/:mint/holders/top` | [memecoinapi.com/endpoints/holders-top/](https://memecoinapi.com/endpoints/holders-top/) |
+
+memecoinapi.com has 60+ memecoin endpoints (launches, curves, holders, bundles, dev history, safety, wallets) on Solana and the other big chains, plus an [MCP server](https://memecoinapi.com/mcp/) for Claude and Cursor. Want all of them from Node? Use the full SDK: [memecoin-api](https://github.com/blixtrade/memecoin-api).
+
+## More free tools
+
+- [pumpfun-new-tokens](https://github.com/blixtrade/pumpfun-new-tokens): pump.fun New Tokens
+- [pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker): pump.fun Graduation Tracker
+- [pumpfun-bonding-curve](https://github.com/blixtrade/pumpfun-bonding-curve): pump.fun Bonding Curve Progress
+- [memecoin-bundle-checker](https://github.com/blixtrade/memecoin-bundle-checker): Memecoin Bundle Checker
+- [pumpfun-sniper-checker](https://github.com/blixtrade/pumpfun-sniper-checker): pump.fun Sniper Checker
+- [pumpfun-dev-checker](https://github.com/blixtrade/pumpfun-dev-checker): pump.fun Dev Checker
+- [memecoin-safety-score](https://github.com/blixtrade/memecoin-safety-score): Memecoin Safety Score
+- [memecoin-honeypot-checker](https://github.com/blixtrade/memecoin-honeypot-checker): Memecoin Honeypot Checker
+- [pumpfun-creator-fees](https://github.com/blixtrade/pumpfun-creator-fees): pump.fun Creator Fees Checker
+- [memecoin-wallet-pnl](https://github.com/blixtrade/memecoin-wallet-pnl): Memecoin Wallet PnL
+- [pumpfun-stream](https://github.com/blixtrade/pumpfun-stream): pump.fun Live Stream
+- [memecoin-trending](https://github.com/blixtrade/memecoin-trending): Trending Memecoins
+- [memecoin-price](https://github.com/blixtrade/memecoin-price): Memecoin Price API
+- [memecoin-launchpad-tracker](https://github.com/blixtrade/memecoin-launchpad-tracker): Memecoin Launchpad Tracker
+- [pumpfun-api](https://github.com/blixtrade/pumpfun-api): pump.fun API for JavaScript
+- [memecoin-api-python](https://github.com/blixtrade/memecoin-api-python): Memecoin API for Python
+- [memecoin-scanner](https://github.com/blixtrade/memecoin-scanner): Memecoin Scanner
+- [smart-money-tracker](https://github.com/blixtrade/smart-money-tracker): Smart Money Tracker
+- [pumpfun-sniper-alerts](https://github.com/blixtrade/pumpfun-sniper-alerts): pump.fun Sniper Alerts
+- [memecoin-telegram-bot](https://github.com/blixtrade/memecoin-telegram-bot): Memecoin Telegram Bot
+- [pumpfun-discord-alerts](https://github.com/blixtrade/pumpfun-discord-alerts): pump.fun Discord Alerts
+- [memecoin-mcp-server](https://github.com/blixtrade/memecoin-mcp-server): Memecoin MCP Server
+- [memecoin-portfolio-tracker](https://github.com/blixtrade/memecoin-portfolio-tracker): Memecoin Portfolio Tracker
+- [memecoin-copycat-checker](https://github.com/blixtrade/memecoin-copycat-checker): Memecoin Copycat Checker
+
+## Contributing
+
+Issues and pull requests are welcome. If this saved you time, a star helps other people find it.
+
+Not affiliated with pump.fun or any launchpad named here. Nothing here is financial advice.
+
+## License
+
+MIT

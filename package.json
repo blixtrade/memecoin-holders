@@ -1,0 +1,48 @@
+{
+  "name": "memecoin-holders",
+  "version": "1.0.0",
+  "description": "Top 20 holders of any Solana memecoin with their share of supply, the top 10 / top 20 / dev share, and the curve and pool wallets flagged. CLI and Node library. Powered by memecoinapi.com.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "memecoin-holders": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "memecoin",
+    "solana",
+    "pumpfun",
+    "pump-fun",
+    "crypto",
+    "memecoin-api",
+    "solana-api",
+    "nodejs",
+    "cli",
+    "web3",
+    "token-holders",
+    "top-holders",
+    "holder-distribution",
+    "whales",
+    "rug-check",
+    "memecoin-safety",
+    "pumpfun-api",
+    "solana-token"
+  ],
+  "homepage": "https://memecoinapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/memecoin-holders.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
