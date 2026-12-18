@@ -7,13 +7,13 @@ Top 20 holders of any Solana memecoin with their share of supply, the top 10 / t
   &nbsp;<a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a>
 </p>
 
-![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![npm version](https://img.shields.io/npm/v/memecoin-holders?color=14f195)](https://www.npmjs.com/package/memecoin-holders) [![npm downloads](https://img.shields.io/npm/dm/memecoin-holders)](https://www.npmjs.com/package/memecoin-holders) ![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 ## Quick start
 
 ```bash
 export MEMECOINAPI_KEY=c2a_your_key        # PowerShell: $env:MEMECOINAPI_KEY="c2a_your_key"
-npx github:blixtrade/memecoin-holders --help
+npx memecoin-holders --help
 ```
 
 Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call costs a fraction of a cent from your credit; see [pricing](https://memecoinapi.com/pricing).
@@ -21,7 +21,7 @@ Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call 
 ## Use it from the terminal
 
 ```bash
-npx github:blixtrade/memecoin-holders 8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump
+npx memecoin-holders 8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump
 ```
 
 Add `--json` to any command for the raw answer.
@@ -42,7 +42,7 @@ Holders: 216   top 10: 26.94%   top 20: 39.69%   dev: 0%
 ## Use it from Node
 
 ```bash
-npm install github:blixtrade/memecoin-holders
+npm install memecoin-holders
 ```
 
 ```js
