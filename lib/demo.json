@@ -1,0 +1,87 @@
+{
+  "routes": {
+    "/v1/memecoin/token/8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump/holders/top": "holders-top"
+  },
+  "args": {
+    "_": [
+      "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump"
+    ]
+  },
+  "fixtures": {
+    "holders-top": {
+      "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+      "name": "NELSON",
+      "symbol": "NELSON",
+      "price_usd": 1.492e-05,
+      "market_cap_usd": 14899,
+      "liquidity_usd": 7379.06,
+      "volume_24h_usd": 69911.36,
+      "created_at": "2026-11-28T17:57:38.000Z",
+      "stage": "graduated",
+      "progress_pct": 100,
+      "image": "https://cdn.dexscreener.com/cms/images/Qq8xJ5R_Ax3mOd-G?width=800&height=800&quality=95&format=auto",
+      "pair": "2tRUjxHZpDRy87gNeSjxzTvk84SDnQkVcXqGzY8RatCv",
+      "dex": "pumpswap",
+      "supply": 936421141.352601,
+      "dev": "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+      "dev_wallets": [
+        "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+        "2QWRPi4ytjCnBpu1wm3RTMa1KcAdoDYWtQkTXa8d9R31"
+      ],
+      "holders": [
+        {
+          "rank": 1,
+          "wallet": "2tRUjxHZpDRy87gNeSjxzTvk84SDnQkVcXqGzY8RatCv",
+          "token_account": "5huFXnYJLsAysv3zCqQLPHNAriBMpAFAMQn7NCawhUri",
+          "amount": 297580520,
+          "pct": 31.78,
+          "is_curve": false,
+          "is_pool": true,
+          "is_dev": false,
+          "label": "pumpswap pool"
+        },
+        {
+          "rank": 2,
+          "wallet": "DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC",
+          "token_account": "8QkMphCucYt1T3kJRiKerbKsucuhy8mGpwPqEKbMTXHT",
+          "amount": 31188468,
+          "pct": 3.33,
+          "is_curve": false,
+          "is_pool": false,
+          "is_dev": false,
+          "label": null
+        },
+        {
+          "rank": 3,
+          "wallet": "argBY3beN7VRYuDCiwktZ9sDSG3UncrpzSwjQ83pwER",
+          "token_account": "XAs8eakZndcDTBNQMkFxRGsBqmLfptx65qykgeuVjXA",
+          "amount": 29864072,
+          "pct": 3.19,
+          "is_curve": false,
+          "is_pool": false,
+          "is_dev": false,
+          "label": null
+        },
+        {
+          "rank": 4,
+          "wallet": "ELj5RdRsq31h8qvNhtaq1nWJkLFf1G5gL5XVTinj1DoS",
+          "token_account": "AtP4FGeFQK6fjshU3cBdYrHsYmVHjnsmuf8EvFAkgBTb",
+          "amount": 28774785,
+          "pct": 3.07,
+          "is_curve": false,
+          "is_pool": false,
+          "is_dev": false,
+          "label": null
+        }
+      ],
+      "count": 20,
+      "holders_total": 216,
+      "top10_pct": 26.94,
+      "top20_pct": 39.69,
+      "dev_pct": 0,
+      "curve_pct": 0,
+      "pools_pct": 31.78,
+      "note": "The 20 largest token accounts read on chain, each as a % of total supply. The bonding curve and pools are flagged and left out of top10_pct / top20_pct. dev_wallets are the deployer (Jupiter's record) and the wallet the pump.fun curve pays creator fees to; a dev below the top 20 shows as dev_pct 0."
+    }
+  }
+}

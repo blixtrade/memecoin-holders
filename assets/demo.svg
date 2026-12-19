@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" role="img" aria-label="blixtrade/memecoin-holders — Top 20 holders of any Solana memecoin with their share o">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="320" rx="12" fill="url(#bg)" stroke="#1f2937" stroke-width="1.5"/>
+  <rect width="820" height="36" rx="12" fill="#161b26"/>
+  <rect y="24" width="820" height="12" fill="#161b26"/>
+  <circle cx="20" cy="18" r="5.5" fill="#ef4444"/>
+  <circle cx="38" cy="18" r="5.5" fill="#f59e0b"/>
+  <circle cx="56" cy="18" r="5.5" fill="#22c55e"/>
+  <text x="410" y="22" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12">blixtrade/memecoin-holders — Top 20 holders of any Solana memecoin with their share o</text>
+  <text x="22" y="68" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700">$&#160;memecoin-holders&#160;8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump</text>
+  <text x="22" y="90" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">$NELSON&#160;&#160;8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump</text>
+  <text x="22" y="112" fill="#e2e8f0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">Holders:&#160;216&#160;&#160;&#160;top&#160;10:&#160;26.94%&#160;&#160;&#160;top&#160;20:&#160;39.69%&#160;&#160;&#160;dev:&#160;0%</text>
+  <text x="22" y="134" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13"></text>
+  <text x="22" y="156" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">#&#160;&#160;WALLET&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;SHARE</text>
+  <text x="22" y="178" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">-&#160;&#160;--------------------------------------------&#160;&#160;------&#160;&#160;----</text>
+  <text x="22" y="200" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">1&#160;&#160;2tRUjxHZpDRy87gNeSjxzTvk84SDnQkVcXqGzY8RatCv&#160;&#160;31.78%&#160;&#160;pool</text>
+  <text x="22" y="222" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">2&#160;&#160;DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC&#160;&#160;3.33%</text>
+  <text x="22" y="244" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">3&#160;&#160;argBY3beN7VRYuDCiwktZ9sDSG3UncrpzSwjQ83pwER&#160;&#160;&#160;3.19%</text>
+  <text x="22" y="266" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">4&#160;&#160;ELj5RdRsq31h8qvNhtaq1nWJkLFf1G5gL5XVTinj1DoS&#160;&#160;3.07%</text>
+</svg>
