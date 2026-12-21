@@ -1,3 +1,4 @@
+export { freeTopHolders } from './lib/free.js';
 import { call, addr, API, KEY_URL, MemecoinApiError } from './lib/client.js';
 import { usd, pct, num, short, ago, yes, table } from './lib/format.js';
 export { API, KEY_URL, MemecoinApiError };
@@ -18,6 +19,7 @@ export function view(d) {
 }
 
 export async function run(args) {
+  if (args.free) { if (!args._[0]) throw new Error(USAGE); const { freeTopHolders } = await import('./lib/free.js'); const data = await freeTopHolders(args._[0]); return { data, text: view(data) }; }
   if (!args._[0]) throw new Error(USAGE);
   const data = await topHolders(args._[0]);
   return { data, text: view(data) };
