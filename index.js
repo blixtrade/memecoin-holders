@@ -17,12 +17,17 @@ export function toCsv(d) {
   return ['rank,wallet,pct,tag', ...rows].join('\r\n');
 }
 
+const hasNumber = (value) => Number.isFinite(value) ||
+  (typeof value === 'string' && value.trim() !== '' && Number.isFinite(Number(value)));
+const share = (value) => hasNumber(value) ? num(value) + '%' : '-';
+
 export function view(d) {
   return [
     (d.symbol ? '$' + d.symbol + '  ' : '') + d.mint,
-    'Holders: ' + num(d.holders_total, 0) + '   top 10: ' + num(d.top10_pct) + '%   top 20: ' + num(d.top20_pct) + '%   dev: ' + num(d.dev_pct) + '%',
+    'Holders: ' + (hasNumber(d.holders_total) ? num(d.holders_total, 0) : '-') +
+      '   top 10: ' + share(d.top10_pct) + '   top 20: ' + share(d.top20_pct) + '   dev: ' + share(d.dev_pct),
     '',
-    table(d.holders || [], [['#', (h) => h.rank], ['WALLET', (h) => h.wallet], ['SHARE', (h) => num(h.pct) + '%'], ['', tag]]),
+    table(d.holders || [], [['#', (h) => h.rank], ['WALLET', (h) => h.wallet], ['SHARE', (h) => share(h.pct)], ['', tag]]),
   ].join('\n');
 }
 
