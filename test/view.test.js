@@ -25,3 +25,6 @@ test('preserves zero shares, numeric strings and the symbol', () => {
   assert.match(text, /^\$COIN  ABC\nHolders: 0   top 10: 2.5%   top 20: 3%   dev: 0%/);
   assert.match(text, /Alice +0%$/);
 });
+
+
+test('view shows an empty state with no holders', () => { const out = view({ mint: 'M', holders: [] }); assert.ok(out.includes('No holder data available.')); });
