@@ -27,7 +27,7 @@ export function view(d) {
     'Holders: ' + (hasNumber(d.holders_total) ? num(d.holders_total, 0) : '-') +
       '   top 10: ' + share(d.top10_pct) + '   top 20: ' + share(d.top20_pct) + '   dev: ' + share(d.dev_pct),
     '',
-    table(d.holders || [], [['#', (h) => h.rank], ['WALLET', (h) => h.wallet], ['SHARE', (h) => share(h.pct)], ['', tag]]),
+    (d.holders || []).length ? table(d.holders, [['#', (h) => h.rank], ['WALLET', (h) => h.wallet], ['SHARE', (h) => share(h.pct)], ['', tag]]) : 'No holder data available.',
   ].join('\n');
 }
 
